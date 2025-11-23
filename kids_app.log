@@ -1,0 +1,51 @@
+2025-11-21 22:26:43,993 [WARNING]  * Debugger is active!
+2025-11-21 22:26:43,999 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:27:24,048 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\app.py', reloading
+2025-11-21 22:27:25,536 [WARNING]  * Debugger is active!
+2025-11-21 22:27:25,543 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:31:37,649 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\app.py', reloading
+2025-11-21 22:31:39,128 [WARNING]  * Debugger is active!
+2025-11-21 22:31:39,135 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:33:46,779 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\db.py', reloading
+2025-11-21 22:33:47,941 [WARNING]  * Debugger is active!
+2025-11-21 22:33:47,946 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:33:52,106 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\signup_v1.py', reloading
+2025-11-21 22:33:52,982 [WARNING]  * Debugger is active!
+2025-11-21 22:33:52,987 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:00,330 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\signup_v2.py', reloading
+2025-11-21 22:34:01,519 [WARNING]  * Debugger is active!
+2025-11-21 22:34:01,527 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:12,049 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\login_v1.py', reloading
+2025-11-21 22:34:13,149 [WARNING]  * Debugger is active!
+2025-11-21 22:34:13,154 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:18,330 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\login_v2.py', reloading
+2025-11-21 22:34:19,340 [WARNING]  * Debugger is active!
+2025-11-21 22:34:19,346 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:29,713 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\verify_v1.py', reloading
+2025-11-21 22:34:30,574 [WARNING]  * Debugger is active!
+2025-11-21 22:34:30,579 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:35,795 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\verify_v2.py', reloading
+2025-11-21 22:34:36,787 [WARNING]  * Debugger is active!
+2025-11-21 22:34:36,794 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:45,186 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\help_v1.py', reloading
+2025-11-21 22:34:47,202 [WARNING]  * Debugger is active!
+2025-11-21 22:34:47,211 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:34:51,420 [INFO]  * Detected change in 'C:\\xampp\\htdocs\\helloworld\\kids_app_backend\\routes\\help_v2.py', reloading
+2025-11-21 22:35:54,987 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 22:35:54,987 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-21 22:35:54,990 [INFO]  * Restarting with stat
+2025-11-21 22:35:55,581 [WARNING]  * Debugger is active!
+2025-11-21 22:35:55,586 [INFO]  * Debugger PIN: 110-157-861
+2025-11-21 22:35:55,623 [WARNING] 404 Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-21 22:35:55,624 [INFO] 127.0.0.1 - - [21/Nov/2025 22:35:55] "[33mGET /help HTTP/1.1[0m" 404 -
+2025-11-21 22:36:08,848 [WARNING] 404 Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-21 22:36:08,851 [INFO] 127.0.0.1 - - [21/Nov/2025 22:36:08] "[33mGET /help HTTP/1.1[0m" 404 -
+2025-11-21 22:36:15,210 [WARNING] 404 Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-21 22:36:15,210 [INFO] 127.0.0.1 - - [21/Nov/2025 22:36:15] "[33mGET /asdfasdfdsf HTTP/1.1[0m" 404 -
+2025-11-22 01:08:15,106 [WARNING] 404 Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-22 01:08:15,120 [INFO] 127.0.0.1 - - [22/Nov/2025 01:08:15] "[33mOPTIONS /api/v2/profile HTTP/1.1[0m" 404 -
+2025-11-22 01:10:11,813 [WARNING] 404 Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-22 01:10:11,814 [INFO] 127.0.0.1 - - [22/Nov/2025 01:10:11] "[33mOPTIONS /api/v2/profile HTTP/1.1[0m" 404 -
+2025-11-22 01:10:14,539 [WARNING] 404 Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-22 01:10:14,539 [INFO] 127.0.0.1 - - [22/Nov/2025 01:10:14] "[33mOPTIONS /api/v2/profile HTTP/1.1[0m" 404 -
